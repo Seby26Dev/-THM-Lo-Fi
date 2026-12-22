@@ -47,7 +47,7 @@ Let s try without the root directory first
 
 ![image](https://github.com/user-attachments/assets/9a7fa12b-6a74-4b1a-a9d9-d7398edf184e)
 
-Perfect 👑
+Perfect 
 Now... where is the flag ? After some deep digging ... 2h 🥹 I found it in 
 ```
 ?page=../../../../flag.txt
